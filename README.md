@@ -23,3 +23,28 @@ A desktop Snake game built using Python and Tkinter, focusing on clean game logi
 - Managing persistent state across sessions  
 - Separating gameplay logic from application control  
 
+---
+
+## Download and Run
+
+Download the latest version from Releases:
+
+https://github.com/King00-wq/snake-game-python-tkinter/releases/tag/v1.0
+
+Steps:
+1. Download the `.zip` file or `.exe`  
+2. Extract if needed  
+3. Run `game.exe`  
+
+---
+
+Note:
+Windows may show a security warning when opening the .exe.
+Click "More info" → "Run anyway" to proceed.
+
+---
+
+## Run from Source
+
+```bash
+python game.py
